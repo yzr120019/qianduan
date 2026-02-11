@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文件上传网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <h1>文件上传网站</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#upload">文件上传</a></li>
+                    <li><a href="#admin">管理员</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>欢迎访问文件上传网站</h2>
+            <p>任何人，随时随地都可以上传文件，管理员可以下载</p>
+            <a href="#upload" class="btn">立即上传</a>
+        </div>
+    </section>
+
+    <section id="upload" class="upload">
+        <div class="container">
+            <h2>文件上传</h2>
+            <p>请选择您要上传的文件</p>
+            <form id="upload-form">
+                <div class="form-group">
+                    <label for="file">选择文件</label>
+                    <input type="file" id="file" name="file" required multiple>
+                </div>
+                <div class="form-group">
+                    <label for="description">文件描述（可选）</label>
+                    <input type="text" id="description" name="description" placeholder="请输入文件描述">
+                </div>
+                <button type="submit" class="btn">上传文件</button>
+            </form>
+            <div id="upload-result" class="upload-result"></div>
+        </div>
+    </section>
+
+    <section id="admin" class="admin">
+        <div class="container">
+            <h2>管理员区域</h2>
+            <div id="admin-login" class="admin-login">
+                <h3>管理员登录</h3>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="username">用户名</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">密码</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn">登录</button>
+                </form>
+            </div>
+            <div id="file-list" class="file-list" style="display: none;">
+                <h3>上传文件列表</h3>
+                <div id="files-container"></div>
+                <button id="logout-btn" class="btn logout-btn">退出登录</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>关于我们</h2>
+            <p>我们致力于创建一个任何人都可以随时随地访问的文件上传网站。无论您身在何处，使用什么设备，都能轻松上传文件，管理员可以方便地下载和管理。</p>
+            <div class="about-features">
+                <div class="feature">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=file%20upload%20icon%20modern%20flat%20design&image_size=square" alt="文件上传">
+                    <h3>文件上传</h3>
+                    <p>支持多种文件格式上传</p>
+                </div>
+                <div class="feature">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=admin%20management%20icon%20modern%20flat%20design&image_size=square" alt="管理员管理">
+                    <h3>管理员管理</h3>
+                    <p>安全的管理员登录和文件管理</p>
+                </div>
+                <div class="feature">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=global%20access%20icon%20modern%20flat%20design&image_size=square" alt="全球访问">
+                    <h3>全球访问</h3>
+                    <p>随时随地访问和上传文件</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 文件上传网站. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
